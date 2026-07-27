@@ -14,4 +14,4 @@ select distinct
 
     price
 
-from {{ ref('stg_products') }}
+from {{ ref('int_products') }}

@@ -15,7 +15,7 @@ select distinct
 
     created_at
 
-from {{ ref('stg_customers') }}
+from {{ ref('int_customers') }}
 
 {{ incremental_filter('created_at') }}
 {{ backfill_filter('created_at') }}

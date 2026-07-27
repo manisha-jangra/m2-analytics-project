@@ -30,7 +30,7 @@ select
 
     amount
 
-from {{ ref('orders_enriched') }}
+from {{ ref('int_orders_enriched') }}
 
 {{ backfill_filter('order_date') }}
 
